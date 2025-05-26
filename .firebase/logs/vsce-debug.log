@@ -1,0 +1,45 @@
+[debug] [2025-05-26T15:34:29.942Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-05-26T15:34:33.771Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-05-26T15:34:33.772Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-05-26T15:34:33.806Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.6.1) on port 50001
+[info] i  dataconnect: downloading dataconnect-emulator-2.6.1... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-2.6.1..."}}
+[debug] [2025-05-26T15:34:37.770Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-linux-v2.6.1 
+[debug] [2025-05-26T15:34:38.054Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-linux-v2.6.1 200
+[debug] [2025-05-26T15:34:38.054Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-linux-v2.6.1 [stream]
+[debug] [2025-05-26T15:34:39.528Z] I0526 15:34:39.508488     276 control.go:73] [/emulator/fdc-quickstart-web 6c21] UpdateResources(): done
+Schema: sources: schema/schema.gql [2945B] 
+Connector "movie-connector": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0526 15:34:39.508488     276 control.go:73] [/emulator/fdc-quickstart-web 6c21] UpdateResources(): done\nSchema: sources: schema/schema.gql [2945B] \nConnector \"movie-connector\": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] \n"}}
+[debug] [2025-05-26T15:34:39.529Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-05-26T15:34:39.529Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-05-26T15:34:39.530Z] Starting Data Connect Emulator with command {"binary":"/home/user/.cache/firebase/emulators/dataconnect-emulator-2.6.1","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/home/user/firebasesdataconnect/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/home/user/.cache/firebase/emulators/dataconnect-emulator-2.6.1\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/home/user/firebasesdataconnect/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-05-26T15:34:39.543Z] I0526 15:34:39.543212     287 load.go:37] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0526 15:34:39.543212     287 load.go:37] Reloading schema and connectors...\n"}}
+[debug] [2025-05-26T15:34:39.579Z] I0526 15:34:39.579034     287 control.go:73] [/emulator/fdc-quickstart-web fd1f] UpdateResources(): done
+Schema: sources: schema/schema.gql [2945B] 
+Connector "movie-connector": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0526 15:34:39.579034     287 control.go:73] [/emulator/fdc-quickstart-web fd1f] UpdateResources(): done\nSchema: sources: schema/schema.gql [2945B] \nConnector \"movie-connector\": sources: movie-connector/mutations.gql [2673B] movie-connector/queries.gql [6315B] \n"}}
+[debug] [2025-05-26T15:34:39.616Z] I0526 15:34:39.614828     287 codegen.go:82] [connector "movie-connector" javascriptSdk] Generating sources into "/home/user/firebasesdataconnect/app/src/lib/dataconnect-sdk"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0526 15:34:39.614828     287 codegen.go:82] [connector \"movie-connector\" javascriptSdk] Generating sources into \"/home/user/firebasesdataconnect/app/src/lib/dataconnect-sdk\"\n"}}
+[debug] [2025-05-26T15:34:39.624Z] I0526 15:34:39.623892     287 collector.go:107] schema extensions wrote into "/home/user/firebasesdataconnect/dataconnect/.dataconnect/schema"
+Generated sources: main/mutation.gql [23905B] main/implicit.gql [2031B] main/input.gql [41706B] main/relation.gql [25933B] main/query.gql [8831B] prelude.gql [71531B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0526 15:34:39.623892     287 collector.go:107] schema extensions wrote into \"/home/user/firebasesdataconnect/dataconnect/.dataconnect/schema\"\nGenerated sources: main/mutation.gql [23905B] main/implicit.gql [2031B] main/input.gql [41706B] main/relation.gql [25933B] main/query.gql [8831B] prelude.gql [71531B] \n"}}
+[debug] [2025-05-26T15:34:39.624Z] I0526 15:34:39.624362     287 collector.go:107] connector "movie-connector" javascriptSdk wrote into "/home/user/firebasesdataconnect/app/src/lib/dataconnect-sdk"
+Generated sources: index.d.ts [13885B] esm/index.esm.js [5123B] esm/package.json [17B] index.cjs.js [5869B] package.json [630B] README.md [59731B] 
+I0526 15:34:39.624481     287 installsdk.go:49] Package @movie/dataconnect is already installed. Skipping installation
+I0526 15:34:39.624505     287 load.go:115] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0526 15:34:39.624362     287 collector.go:107] connector \"movie-connector\" javascriptSdk wrote into \"/home/user/firebasesdataconnect/app/src/lib/dataconnect-sdk\"\nGenerated sources: index.d.ts [13885B] esm/index.esm.js [5123B] esm/package.json [17B] index.cjs.js [5869B] package.json [630B] README.md [59731B] \nI0526 15:34:39.624481     287 installsdk.go:49] Package @movie/dataconnect is already installed. Skipping installation\nI0526 15:34:39.624505     287 load.go:115] Finished reloading\n"}}
+[debug] [2025-05-26T15:34:39.625Z] I0526 15:34:39.624955     287 dev.go:95] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0526 15:34:39.624955     287 dev.go:95] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2025-05-26T15:34:39.750Z] I0526 15:34:39.750602     287 engine.go:170] [/emulator/fdc-quickstart-web fd1f] ExecuteGraphqlRead IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0526 15:34:39.750602     287 engine.go:170] [/emulator/fdc-quickstart-web fd1f] ExecuteGraphqlRead IntrospectionQuery: succeeded. \n"}}
+[debug] [2025-05-26T15:35:06.797Z] Running auto auth
+[debug] [2025-05-26T15:35:07.532Z] No OAuth tokens found
+[debug] [2025-05-26T15:35:07.532Z] [Firebase Plugin] User found:  macwater90@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-05-26T15:35:07.535Z] No OAuth tokens found
+[debug] [2025-05-26T15:35:07.535Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-05-26T15:35:08.060Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-05-26T15:35:08.061Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
